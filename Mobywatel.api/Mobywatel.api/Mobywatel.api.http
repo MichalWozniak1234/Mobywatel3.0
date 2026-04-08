@@ -1,0 +1,6 @@
+@Mobywatel.api_HostAddress = http://localhost:5130
+
+GET {{Mobywatel.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
