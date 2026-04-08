@@ -54,3 +54,23 @@ CodeCoverage/
 TestResult.xml
 nunit-*.xml
 /Company/node_modules/tailwindcss
+
+# JetBrains
+.idea/
+
+# macOS
+.DS_Store
+
+# JavaScript / Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ruby / bundler, jeśli używasz iOS tooling
+.bundle/
+vendor/
+
+# React Native / Metro
+.expo/
+.expo-shared/
